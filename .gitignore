@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Spark / Hadoop
+data/
+*.crc
+_SUCCESS
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
